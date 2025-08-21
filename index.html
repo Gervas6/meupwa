@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/icon-72x72.png" />
+    <link rel="apple-touch-icon" href="icons/icon-96x96.png" />
+    <link rel="apple-touch-icon" href="icons/icon-128x128.png" />
+    <link rel="apple-touch-icon" href="icons/icon-144x144.png" />
+    <link rel="apple-touch-icon" href="icons/icon-152x152.png" />
+    <link rel="apple-touch-icon" href="icons/icon-192x192.png" />
+    <link rel="apple-touch-icon" href="icons/icon-384x384.png" />
+    <link rel="apple-touch-icon" href="icons/icon-512x512.png" />
+    <meta name="apple-mobile-web-app-status-bar" content="#db4938" />
+    <meta name="theme-color" content="#db4938" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-md bg-dark navbar-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Gervásio</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Sherk</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="fotos.html">Carros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="outros.html">outros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <div class="row align-items-center">
+            <div class="col-sm-12 col-md-4">
+                <h1 class="text-center">O Burro</h1>
+                <img class="img-fluid" src="burro.png" alt="Giant Panda">
+            </div>
+            <div class="col-sm-12 col-md-8 d-flex align-items-center">
+                <p>O Burro do Shrek é um dos personagens mais carismáticos da franquia. Ele é falante, divertido, leal e
+                    um pouco atrapalhado, servindo como o alívio cômico da história. Desde que conhece Shrek, se torna
+                    seu amigo inseparável, acompanhando-o em todas as aventuras. Sua personalidade extrovertida
+                    contrasta com o jeito rabugento do ogro, criando situações hilárias. Além disso, o Burro demonstra
+                    coragem e um coração enorme, sempre disposto a ajudar, mesmo quando tem medo. Ah, e claro, ele
+                    também tem uma paixão nada comum: a Dragão, com quem acaba formando uma família.</p>
+            </div>
+        </div>
+
+
+        <div class="row align-items-center mt-4">
+            <div class="col-sm-12 col-md-4">
+                <h1 class="text-center">Shrek</h1>
+                <img class="img-fluid" src="shrek.jpg" alt="O Shrek">
+            </div>
+            <div class="col-sm-12 col-md-8 d-flex align-items-center">
+                <p>Shrek é um ogro grande, verde e de personalidade rabugenta, protagonista da famosa franquia de
+                    animação. No início, vive isolado em seu pântano, preferindo a solidão e afastando todos que se
+                    aproximam. No entanto, sua vida muda quando embarca em uma missão para resgatar a princesa Fiona,
+                    conhecendo o Burro e descobrindo o valor da amizade e do amor. Apesar da aparência intimidadora,
+                    Shrek tem um bom coração e, ao longo da história, aprende a aceitar a si mesmo e a conviver com os
+                    outros, provando que ser diferente é algo especial.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        if ("serviceWorker" in navigator) {
+            window.addEventListener("load", function () {
+                navigator.serviceWorker
+                    .register("/meupwa/service-worker.js")
+                    .then(res => console.log("service worker registered"))
+                    .catch(err => console.log("service worker not registered", err))
+            })
+        }
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
